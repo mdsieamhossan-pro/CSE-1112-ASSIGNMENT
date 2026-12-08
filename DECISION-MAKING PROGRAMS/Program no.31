@@ -1,0 +1,15 @@
+// 31. Write a C program to check whether a student has passed or failed.
+
+#include <stdio.h>
+int main() {
+    float marks;
+    printf("Enter marks (out of 100): ");
+    scanf("%f", &marks);
+
+    if (marks >= 33) {
+        printf("Passed\n");
+    } else {
+        printf("Failed\n");
+    }
+    return 0;
+}
