@@ -1,0 +1,12 @@
+// 176. Write a C program to access a variable using a pointer.
+
+#include <stdio.h>
+int main() {
+    int x = 25;
+    int *p = &x;
+
+    printf("Original value of x = %d\n", *p);
+    *p = 50;
+    printf("Modified value of x = %d\n", x);
+    return 0;
+}

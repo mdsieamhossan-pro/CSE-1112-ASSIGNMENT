@@ -1,0 +1,22 @@
+// 230. Write a C program to store employee information using structure.
+
+#include <stdio.h>
+struct Employee {
+    int id;
+    char name[50];
+    float salary;
+};
+
+int main() {
+    struct Employee emp;
+    printf("Enter Employee ID: ");
+    scanf("%d", &emp.id);
+    printf("Enter Employee Name: ");
+    scanf(" %[^\n]", emp.name);
+    printf("Enter Salary: ");
+    scanf("%f", &emp.salary);
+
+    printf("\n--- Employee Information ---\n");
+    printf("ID: %d\nName: %s\nSalary: %.2f\n", emp.id, emp.name, emp.salary);
+    return 0;
+}
